@@ -1,0 +1,6 @@
+project_id = "he-tutor-site"
+
+[functions.booking-email]
+# The handler authenticates a random, private, per-delivery capability token.
+# It never accepts an arbitrary recipient or booking body from a visitor.
+verify_jwt = false

@@ -17,6 +17,7 @@
 - 微信二维码弹窗与移动端固定 CTA
 - 8 位数字查询码和状态查询
 - Supabase 实时预约、人工审核和管理员后台
+- 新预约邮件通知：QQ 邮箱 SMTP 服务端发送、私有通知队列和失败重试（部署配置见 [EMAIL-NOTIFICATIONS.md](EMAIL-NOTIFICATIONS.md)）
 
 ## 预约审核版使用方法
 
